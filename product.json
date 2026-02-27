@@ -1,0 +1,6 @@
+[
+  { "name": "Iphone 13", "price": 2000, "color": "red" },
+  { "name": "Samsung S21", "price": 900, "color": "black" },
+  { "name": "Xiaomi Mi 11", "price": 1200, "color": "blue" },
+  { "name": "Iphone 11", "price": 800, "color": "white" }
+]

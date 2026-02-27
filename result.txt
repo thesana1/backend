@@ -1,0 +1,7 @@
+File - copy.txt
+File - data.txt
+File - main.js
+File - product.json
+Folder - random1
+Folder - random2
+File - result.txt
